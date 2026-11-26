@@ -26,6 +26,12 @@ AI-industry-hotspots-YYYY-MM-DD.md
 
 | 日期 | 文件名 | 当日瓜田摘要 |
 |------|--------|------|
+| 2026-11-26 | [AI-industry-hotspots-2026-11-26.md](./AI-industry-hotspots-2026-11-26.md) | SpaceX 太空数据中心获 FCC 有条件批准；OpenAI 测私密推理；Character.AI 破产拟卖聊天记录遭 42 州反对；小鹏 IRON 明年进门店 |
+| 2026-11-25 | [AI-industry-hotspots-2026-11-25.md](./AI-industry-hotspots-2026-11-25.md) | Anthropic 跌破发行价；GPT-6 设计蛋白质 35/322 结合成功；混元开源 102 语种翻译模型；Tidal 封禁纯 AI 音乐 |
+| 2026-11-24 | [AI-industry-hotspots-2026-11-24.md](./AI-industry-hotspots-2026-11-24.md) | DeepMind 智能体改进量子算法降本 11.8 倍；NHS 启动 70 万人 AI 乳腺癌筛查；两州起诉 Grok；Claude Ship 可批 PR |
+| 2026-11-23 | [AI-industry-hotspots-2026-11-23.md](./AI-industry-hotspots-2026-11-23.md) | OpenAI 提议统一预训练指标与研发上限；英伟达恢复黄仁勋；亚马逊 75 亿美元收 Decart；GLM-5.4 发布 |
+| 2026-11-22 | [AI-industry-hotspots-2026-11-22.md](./AI-industry-hotspots-2026-11-22.md) | Lean 社区确认黎曼猜想证明正确；Cognition 拟 750 亿美元估值融资；银行收紧 AI 智能体条款；韩国教育部长辞职 |
+| 2026-11-21 | [AI-industry-hotspots-2026-11-21.md](./AI-industry-hotspots-2026-11-21.md) | Anthropic 上市次日 AI 板块蒸发 4 万亿美元；Thinking Machines 开放小模型权重；GPT-6.2 机器人成功率翻倍 |
 | 2026-11-20 | [AI-industry-hotspots-2026-11-20.md](./AI-industry-hotspots-2026-11-20.md) | Anthropic IPO 交割募资 935 亿美元、次日跌 6%；DeepSeek 1050 亿元融资落定；英伟达拟 5 亿美元收购 Inception；微软×英伟达把大模型塞进 Windows PC |
 | 2026-11-19 | [AI-industry-hotspots-2026-11-19.md](./AI-industry-hotspots-2026-11-19.md) | Gemini 4 Neon 三美元开卖；OpenAI 用模型改 AMD GPU 电路；苹果被曝自研自主智能体；德国电信 1 亿欧元投 Mistral |
 | 2026-11-18 | [AI-industry-hotspots-2026-11-18.md](./AI-industry-hotspots-2026-11-18.md) | OpenAI 发 GPT-6.2 双模型；英伟达千亿财报但拒绝黄仁勋回归；Anthropic 明日挂牌；微软拉 40 家搞 AI 透明度；巴黎宣言扩到 17 国 |
