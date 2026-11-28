@@ -26,6 +26,8 @@ AI-industry-hotspots-YYYY-MM-DD.md
 
 | 日期 | 文件名 | 当日瓜田摘要 |
 |------|--------|------|
+| 2026-11-28 | [AI-industry-hotspots-2026-11-28.md](./AI-industry-hotspots-2026-11-28.md) | GPT-6 Astra 参与量子引力论文；OpenAI 反诉苹果窃密；联想预装 ChatGPT；Anthropic 营收同比增 1127% |
+| 2026-11-27 | [AI-industry-hotspots-2026-11-27.md](./AI-industry-hotspots-2026-11-27.md) | 腾讯 AI 双靶点多肽登上《Nature》；SAP 拟裁员至少 1 万人；王兴兴称机器人产量将超汽车；小鹏 IRON 定价披露 |
 | 2026-11-26 | [AI-industry-hotspots-2026-11-26.md](./AI-industry-hotspots-2026-11-26.md) | SpaceX 太空数据中心获 FCC 有条件批准；OpenAI 测私密推理；Character.AI 破产拟卖聊天记录遭 42 州反对；小鹏 IRON 明年进门店 |
 | 2026-11-25 | [AI-industry-hotspots-2026-11-25.md](./AI-industry-hotspots-2026-11-25.md) | Anthropic 跌破发行价；GPT-6 设计蛋白质 35/322 结合成功；混元开源 102 语种翻译模型；Tidal 封禁纯 AI 音乐 |
 | 2026-11-24 | [AI-industry-hotspots-2026-11-24.md](./AI-industry-hotspots-2026-11-24.md) | DeepMind 智能体改进量子算法降本 11.8 倍；NHS 启动 70 万人 AI 乳腺癌筛查；两州起诉 Grok；Claude Ship 可批 PR |
