@@ -26,6 +26,15 @@ AI-industry-hotspots-YYYY-MM-DD.md
 
 | 日期 | 文件名 | 当日瓜田摘要 |
 |------|--------|------|
+| 2026-12-07 | [AI-industry-hotspots-2026-12-07.md](./AI-industry-hotspots-2026-12-07.md) | ARC Prize 首颁大奖、冠军 91.25%；苹果拟建第三方 agent 商店；地瓜机器人芯片出货破千万 |
+| 2026-12-06 | [AI-industry-hotspots-2026-12-06.md](./AI-industry-hotspots-2026-12-06.md) | 路透：NSA 拟限制 AI 密码研究、三家实验室已停敏感项目；OpenAI 称证伪光滑四维庞加莱猜想；DeepMind 发布 2.8 万条 Lean 形式化 |
+| 2026-12-05 | [AI-industry-hotspots-2026-12-05.md](./AI-industry-hotspots-2026-12-05.md) | OpenAI/Anthropic 报告在线密码学弱点；GPT-6.2 Astra 12/12 攻破 AISI 测试网；YouTube 停付纯 AI 音乐分成；阿里开源 Qwen4 |
+| 2026-12-04 | [AI-industry-hotspots-2026-12-04.md](./AI-industry-hotspots-2026-12-04.md) | DeepSeek 考虑收紧开源；美国会推进芯片管制、黄仁勋承认走私；OpenAI 年化营收 500 亿美元低于预期；MedGemma 2 发布 |
+| 2026-12-03 | [AI-industry-hotspots-2026-12-03.md](./AI-industry-hotspots-2026-12-03.md) | Cognition 融资 30 亿美元、估值 780 亿；FrontierCS 2：Claude 通过 28/48；NHS 批准心脏病风险 AI |
+| 2026-12-02 | [AI-industry-hotspots-2026-12-02.md](./AI-industry-hotspots-2026-12-02.md) | 英伟达×SpaceX 发布轨道 AI 硬件；Google 拟把搜索做成个人 agent；欧盟 AI Act 第 9 项禁令生效；微信开源 WePM |
+| 2026-12-01 | [AI-industry-hotspots-2026-12-01.md](./AI-industry-hotspots-2026-12-01.md) | Anthropic 预训练推迟至明年 1 月；Amazon 把 Claude 搬进企业本地机房；影微创新 C 轮超 10 亿元 |
+| 2026-11-30 | [AI-industry-hotspots-2026-11-30.md](./AI-industry-hotspots-2026-11-30.md) | Anthropic/OpenAI 同调呼吁放缓前沿 AI；Anthropic 密码分析成果获 CIRG 评估；英伟达 Nemotron 4；Gemini 4 31 天发现新反应 |
+| 2026-11-29 | [AI-industry-hotspots-2026-11-29.md](./AI-industry-hotspots-2026-11-29.md) | Claude Code 行为受任务表述影响；Hugging Face 恶意 GGUF 波及 2400 人；DeepMind 称能力跃升源于自我改进 |
 | 2026-11-28 | [AI-industry-hotspots-2026-11-28.md](./AI-industry-hotspots-2026-11-28.md) | GPT-6 Astra 参与量子引力论文；OpenAI 反诉苹果窃密；联想预装 ChatGPT；Anthropic 营收同比增 1127% |
 | 2026-11-27 | [AI-industry-hotspots-2026-11-27.md](./AI-industry-hotspots-2026-11-27.md) | 腾讯 AI 双靶点多肽登上《Nature》；SAP 拟裁员至少 1 万人；王兴兴称机器人产量将超汽车；小鹏 IRON 定价披露 |
 | 2026-11-26 | [AI-industry-hotspots-2026-11-26.md](./AI-industry-hotspots-2026-11-26.md) | SpaceX 太空数据中心获 FCC 有条件批准；OpenAI 测私密推理；Character.AI 破产拟卖聊天记录遭 42 州反对；小鹏 IRON 明年进门店 |
