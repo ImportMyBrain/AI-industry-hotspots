@@ -26,6 +26,8 @@ AI-industry-hotspots-YYYY-MM-DD.md
 
 | 日期 | 文件名 | 当日瓜田摘要 |
 |------|--------|------|
+| 2026-12-09 | [AI-industry-hotspots-2026-12-09.md](./AI-industry-hotspots-2026-12-09.md) | 阿里发 HappyWan 视频大模型；腾讯混元 Hy3D PolyGen 3.0；潞晨科技估值 71 亿元；新基准揭 agent 走安全捷径 |
+| 2026-12-08 | [AI-industry-hotspots-2026-12-08.md](./AI-industry-hotspots-2026-12-08.md) | 美 BIS 将远程算力纳入许可；Google Nano Banana 3 接入搜索；Anthropic 禁止用 Claude 破解加密；NYT 起诉 Grok |
 | 2026-12-07 | [AI-industry-hotspots-2026-12-07.md](./AI-industry-hotspots-2026-12-07.md) | ARC Prize 首颁大奖、冠军 91.25%；苹果拟建第三方 agent 商店；地瓜机器人芯片出货破千万 |
 | 2026-12-06 | [AI-industry-hotspots-2026-12-06.md](./AI-industry-hotspots-2026-12-06.md) | 路透：NSA 拟限制 AI 密码研究、三家实验室已停敏感项目；OpenAI 称证伪光滑四维庞加莱猜想；DeepMind 发布 2.8 万条 Lean 形式化 |
 | 2026-12-05 | [AI-industry-hotspots-2026-12-05.md](./AI-industry-hotspots-2026-12-05.md) | OpenAI/Anthropic 报告在线密码学弱点；GPT-6.2 Astra 12/12 攻破 AISI 测试网；YouTube 停付纯 AI 音乐分成；阿里开源 Qwen4 |
