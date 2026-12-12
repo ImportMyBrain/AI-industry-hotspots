@@ -26,6 +26,7 @@ AI-industry-hotspots-YYYY-MM-DD.md
 
 | 日期 | 文件名 | 当日瓜田摘要 |
 |------|--------|------|
+| 2026-12-12 | [AI-industry-hotspots-2026-12-12.md](./AI-industry-hotspots-2026-12-12.md) | OpenAI 发 GPT-6.3 Astra、传 2027 上半年 IPO；英伟达对区域云只租不卖；NIST 发布 SI RMF 2.0 草案；Black Forest Labs 收购 mimic |
 | 2026-12-11 | [AI-industry-hotspots-2026-12-11.md](./AI-industry-hotspots-2026-12-11.md) | DeepSeek 2500 亿美元估值冲科创板；Anthropic 上调自动化研发风险评级；Claude Duet 全球开放接 Stripe；Gemini 专用转写模型 |
 | 2026-12-10 | [AI-industry-hotspots-2026-12-10.md](./AI-industry-hotspots-2026-12-10.md) | 三星 145 亿美元收购 Modexus；Google 企业 agent 全球扩围并接入 Claude；Exa 70 亿美元估值融资；微软喊话国会立法、英国 CMA 调查 Meta |
 | 2026-12-09 | [AI-industry-hotspots-2026-12-09.md](./AI-industry-hotspots-2026-12-09.md) | 阿里发 HappyWan 视频大模型；腾讯混元 Hy3D PolyGen 3.0；潞晨科技估值 71 亿元；新基准揭 agent 走安全捷径 |
