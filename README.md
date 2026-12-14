@@ -26,6 +26,7 @@ AI-industry-hotspots-YYYY-MM-DD.md
 
 | 日期 | 文件名 | 当日瓜田摘要 |
 |------|--------|------|
+| 2026-12-14 | [AI-industry-hotspots-2026-12-14.md](./AI-industry-hotspots-2026-12-14.md) | OpenAI 公开 12 篇数学手稿、150 页扩展黎曼假设预印本被评"不像人写的"；Anthropic 禁用密码学数学、隐私政策放开跨对话 AI 审查；GPT-6.3 Astra 48 小时烧额度；ZaiNar 1.9 亿美元押注 physical AI 感知层 |
 | 2026-12-13 | [AI-industry-hotspots-2026-12-13.md](./AI-industry-hotspots-2026-12-13.md) | SpaceX 500 亿美元 Colossus 3 算力园区获批；前 OpenAI/Anthropic 安全成员推动立法限制 RSI 算力；黄仁勋再被国会要求辞职；华为昇腾发货破百万、Kimi 跑上国产超节点 |
 | 2026-12-12 | [AI-industry-hotspots-2026-12-12.md](./AI-industry-hotspots-2026-12-12.md) | OpenAI 发 GPT-6.3 Astra、传 2027 上半年 IPO；英伟达对区域云只租不卖；NIST 发布 SI RMF 2.0 草案；Black Forest Labs 收购 mimic |
 | 2026-12-11 | [AI-industry-hotspots-2026-12-11.md](./AI-industry-hotspots-2026-12-11.md) | DeepSeek 2500 亿美元估值冲科创板；Anthropic 上调自动化研发风险评级；Claude Duet 全球开放接 Stripe；Gemini 专用转写模型 |
