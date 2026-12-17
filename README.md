@@ -26,6 +26,7 @@ AI-industry-hotspots-YYYY-MM-DD.md
 
 | 日期 | 文件名 | 当日瓜田摘要 |
 |------|--------|------|
+| 2026-12-17 | [AI-industry-hotspots-2026-12-17.md](./AI-industry-hotspots-2026-12-17.md) | Gemini Titanium 白名单发布、48 小时 100+ 零日；Anthropic 借 170 亿美元买英伟达芯片；三星德州 2nm 加码至 1330 亿美元；Replit 收购 Cline；Google 10 亿美元 COPPA 和解；Anthropic×Arm 硬件标准开源；Meta 上下文编辑论文；Ramp 780 亿估值融资 |
 | 2026-12-16 | [AI-industry-hotspots-2026-12-16.md](./AI-industry-hotspots-2026-12-16.md) | 英伟达停发四款合规对华芯片、股价 49 个交易日腰斩；Anthropic 要求立法内置独立评估员；海光深算四号与曙光 scaleX 十万卡超集群；Lyria 4 可编辑音乐模型；NeurIPS 最佳论文 Nemotron-Cascade |
 | 2026-12-14 | [AI-industry-hotspots-2026-12-14.md](./AI-industry-hotspots-2026-12-14.md) | OpenAI 公开 12 篇数学手稿、150 页扩展黎曼假设预印本被评"不像人写的"；Anthropic 禁用密码学数学、隐私政策放开跨对话 AI 审查；GPT-6.3 Astra 48 小时烧额度；ZaiNar 1.9 亿美元押注 physical AI 感知层 |
 | 2026-12-13 | [AI-industry-hotspots-2026-12-13.md](./AI-industry-hotspots-2026-12-13.md) | SpaceX 500 亿美元 Colossus 3 算力园区获批；前 OpenAI/Anthropic 安全成员推动立法限制 RSI 算力；黄仁勋再被国会要求辞职；华为昇腾发货破百万、Kimi 跑上国产超节点 |
