@@ -26,6 +26,7 @@ AI-industry-hotspots-YYYY-MM-DD.md
 
 | 日期 | 文件名 | 当日瓜田摘要 |
 |------|--------|------|
+| 2026-12-18 | [AI-industry-hotspots-2026-12-18.md](./AI-industry-hotspots-2026-12-18.md) | 四州起诉十家 AI 公司、要求验证后才能继续开发；Anthropic 放出几百条生物学猜想加 1 亿美元验证基金；OpenAI 自研芯片 Jalapeño 每瓦吞吐达英伟达 17.1 倍；Databricks 40 亿融资估值 2360 亿；Mistral 5 开放权重；欧盟 FRIA 模板征求意见；Cyera 估值翻至 200 亿、Character.AI 2470 万卖身；OpenAI 硬件延至 2027 年 3 月 |
 | 2026-12-17 | [AI-industry-hotspots-2026-12-17.md](./AI-industry-hotspots-2026-12-17.md) | Gemini Titanium 白名单发布、48 小时 100+ 零日；Anthropic 借 170 亿美元买英伟达芯片；三星德州 2nm 加码至 1330 亿美元；Replit 收购 Cline；Google 10 亿美元 COPPA 和解；Anthropic×Arm 硬件标准开源；Meta 上下文编辑论文；Ramp 780 亿估值融资 |
 | 2026-12-16 | [AI-industry-hotspots-2026-12-16.md](./AI-industry-hotspots-2026-12-16.md) | 英伟达停发四款合规对华芯片、股价 49 个交易日腰斩；Anthropic 要求立法内置独立评估员；海光深算四号与曙光 scaleX 十万卡超集群；Lyria 4 可编辑音乐模型；NeurIPS 最佳论文 Nemotron-Cascade |
 | 2026-12-14 | [AI-industry-hotspots-2026-12-14.md](./AI-industry-hotspots-2026-12-14.md) | OpenAI 公开 12 篇数学手稿、150 页扩展黎曼假设预印本被评"不像人写的"；Anthropic 禁用密码学数学、隐私政策放开跨对话 AI 审查；GPT-6.3 Astra 48 小时烧额度；ZaiNar 1.9 亿美元押注 physical AI 感知层 |
