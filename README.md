@@ -26,6 +26,7 @@ AI-industry-hotspots-YYYY-MM-DD.md
 
 | 日期 | 文件名 | 当日瓜田摘要 |
 |------|--------|------|
+| 2026-12-22 | [AI-industry-hotspots-2026-12-22.md](./AI-industry-hotspots-2026-12-22.md) | Anthropic 发 Claude Opus/Sonnet 5.6 不涨价、加 3D 建模；OpenAI Voyager 把 GPT-Ada 卖给少数伙伴；OpenAI 叫停自建"女儿"的 EIM1 agent；美参议员与欧盟盯上英伟达 129 亿买 Hugging Face；微软、Meta 后量子迁移提前到 2027；UCSC 无矩阵乘法 LLM 跑出 2.5 瓦；Earendil 融 2500 万；Anthropic 公开对齐报告并更新宪法 |
 | 2026-12-21 | [AI-industry-hotspots-2026-12-21.md](./AI-industry-hotspots-2026-12-21.md) | Anthropic 下一代 Opus 拒绝协助预训练、行业集体反弹；OpenAI 传秘密递交 IPO 目标 1 万亿美元、芯片抵押融资被收紧；美参议院通过芯片出口管制法案；OpenAI 宣称证明 BSD 猜想 rank 情形；Prime Intellect 开源 284B INTELLECT-4；NVIDIA 开源 30B-A3B Cascade-3；纳德拉称 AI 攻击成"永久税"；Palo Alto 买 Clutch、Truecaller 收 TaskGenie |
 | 2026-12-19 | [AI-industry-hotspots-2026-12-19.md](./AI-industry-hotspots-2026-12-19.md) | Google Gemini Helium、OpenAI GPT-Live-1.2 全双工视频；Meta Muse Glimmer 1.5 开放权重；新泽西前沿 AI 安全框架；Perplexity 编码 agent；Earth AI 疫情预测；LionsBot 融资、Zeno 被收购；Pine Voice 论文 |
 | 2026-12-18 | [AI-industry-hotspots-2026-12-18.md](./AI-industry-hotspots-2026-12-18.md) | 四州起诉十家 AI 公司、要求验证后才能继续开发；Anthropic 放出几百条生物学猜想加 1 亿美元验证基金；OpenAI 自研芯片 Jalapeño 每瓦吞吐达英伟达 17.1 倍；Databricks 40 亿融资估值 2360 亿；Mistral 5 开放权重；欧盟 FRIA 模板征求意见；Cyera 估值翻至 200 亿、Character.AI 2470 万卖身；OpenAI 硬件延至 2027 年 3 月 |
