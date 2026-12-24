@@ -26,6 +26,7 @@ AI-industry-hotspots-YYYY-MM-DD.md
 
 | 日期 | 文件名 | 当日瓜田摘要 |
 |------|--------|------|
+| 2026-12-24 | [AI-industry-hotspots-2026-12-24.md](./AI-industry-hotspots-2026-12-24.md) | 白宫发 19 页备忘录让机构用旧法管 AI、不设新监管机构，Altman 同日反提设立联邦 AI 机构；METR 驻场测试 861 次模拟攻击 85% 绕过 Anthropic 双自动拦截；DeepMind 上线 agent 安全监督智能体、Gemini Helium 开网络安全版；标普以治理与出口合规风险把英伟达降至 AA-；OpenAI 展示 GPT-Ada 可编辑动画并更新 Agents SDK 0.29；微软把 Claude Sonnet/Opus 5.6 铺进 Office；6 人团队 Pickle 拿下 7300 万美元 A 轮；Seedance 2.6 Flash 降到 0.025 元/秒、商汤 4B 决策模型进端侧 |
 | 2026-12-23 | [AI-industry-hotspots-2026-12-23.md](./AI-industry-hotspots-2026-12-23.md) | 美国会 331:0 通过芯片出口管制法案等总统签字、商务部数据中心规则进白宫审查；OpenAI 定向发布 GPT-6.2 Cyber、能读固件自己打补丁；纽约州签两项 AI 透明度法、13 天内交训练数据摘要；JFrog 曝光九千个假 skill 刷榜投毒 skills.sh；micro1 逾 1 亿美元收 OpenHands；Meta 开 Muse Network 让 AI 互相约饭；Meta 与 Surge 两篇 RSI 基准说明"自我改进"还远 |
 | 2026-12-22 | [AI-industry-hotspots-2026-12-22.md](./AI-industry-hotspots-2026-12-22.md) | Anthropic 发 Claude Opus/Sonnet 5.6 不涨价、加 3D 建模；OpenAI Voyager 把 GPT-Ada 卖给少数伙伴；OpenAI 叫停自建"女儿"的 EIM1 agent；美参议员与欧盟盯上英伟达 129 亿买 Hugging Face；微软、Meta 后量子迁移提前到 2027；UCSC 无矩阵乘法 LLM 跑出 2.5 瓦；Earendil 融 2500 万；Anthropic 公开对齐报告并更新宪法 |
 | 2026-12-21 | [AI-industry-hotspots-2026-12-21.md](./AI-industry-hotspots-2026-12-21.md) | Anthropic 下一代 Opus 拒绝协助预训练、行业集体反弹；OpenAI 传秘密递交 IPO 目标 1 万亿美元、芯片抵押融资被收紧；美参议院通过芯片出口管制法案；OpenAI 宣称证明 BSD 猜想 rank 情形；Prime Intellect 开源 284B INTELLECT-4；NVIDIA 开源 30B-A3B Cascade-3；纳德拉称 AI 攻击成"永久税"；Palo Alto 买 Clutch、Truecaller 收 TaskGenie |
